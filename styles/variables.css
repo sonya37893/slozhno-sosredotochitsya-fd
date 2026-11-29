@@ -2,3 +2,18 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+:root {
+  --bkg-image: url('../images/cover-image-dark.png');
+  --bkg-color: #000028;
+  --head-title: #db00ff;
+  --text-shadow: #ff0070;
+  --font-size: 18px;
+  --font-family: "IBM Plex Mono", monospace;
+  --color-decor: #ff0070;
+  --color__text: #f1b2ce;
+  --bck__text: #ff0070;
+  --color-title: #ff0070;
+  --answer__title: #000028;
+  --subtitle__text: #000028;
+  --decorated-item: #ff0070;
+}
