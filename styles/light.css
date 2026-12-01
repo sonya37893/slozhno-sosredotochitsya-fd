@@ -36,4 +36,10 @@
 
 .theme-light .decor::after {
   display: none;
+} 
+@media (prefers-color-scheme: light) {
+  .decor::before,
+  .decor::after {
+    display: none;
+  }
 }
