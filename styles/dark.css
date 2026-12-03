@@ -21,3 +21,7 @@
   --subtitle__text: #000028;
   --decorated-item: #ff0070;
 }
+:root.theme-dark .decor::before,
+:root.theme-dark .decor::after {
+  display: block;
+}
