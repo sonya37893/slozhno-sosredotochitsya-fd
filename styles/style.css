@@ -250,7 +250,9 @@
   padding: 0;
   list-style: none;
 }
-
+.title__front {
+ font-weight: 400;
+}
 .concentrate__list__item {
   min-width: 0;
 }
