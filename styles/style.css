@@ -560,7 +560,9 @@
     min-width: 0;
     margin: 0;
   }
-
+.concentrate__list { /* правило с гэп нужно оставить, потому что стили наследуются по каскаду и если его убрать наследуется за 768px, у которого gap: 17px, а нужно 20px */
+    gap: 20px;
+}
   .concentrate__list .question__answer__title,
   .concentrate__list .question__answer__text {
     margin: 0;
